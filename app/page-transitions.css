@@ -1,0 +1,46 @@
+@view-transition {
+  navigation: auto;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  nav.framer-G3xzv {
+    view-transition-name: site-navigation;
+  }
+
+  ::view-transition-group(root),
+  ::view-transition-group(site-navigation) {
+    animation-duration: 300ms;
+  }
+
+  ::view-transition-group(site-navigation) {
+    z-index: 1;
+  }
+
+  ::view-transition-old(root) {
+    animation: none;
+    mix-blend-mode: normal;
+  }
+
+  ::view-transition-new(root) {
+    animation: safetails-page-reveal 300ms cubic-bezier(.22, .76, .34, 1) both;
+    mix-blend-mode: normal;
+  }
+}
+
+@keyframes safetails-page-reveal {
+  from {
+    clip-path: circle(0 at 50% 50%);
+    opacity: .45;
+  }
+
+  to {
+    clip-path: circle(75vmax at 50% 50%);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  @view-transition {
+    navigation: none;
+  }
+}

@@ -184,7 +184,7 @@ for (const [filename, source] of [...sources].sort()) {
   writeFileSync('public' + css, stylesheet);
   writeFileSync('public' + fontCss, fonts);
 
-  const markup = ['main', '__framer-badge-container', 'svg-templates'].map((id) => {
+  const markup = ['main', 'svg-templates'].map((id) => {
     const node = nodes.find((entry) => get(entry, 'id') === id);
     if (!node) return '';
     clean(node, url, animations);
