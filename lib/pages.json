@@ -1,0 +1,258 @@
+{
+  "/about": {
+    "filename": "about.html",
+    "css": "/reference/about.css",
+    "fontCss": "/reference/fonts-7e8da879b75b.css",
+    "title": "About SafeTails | Our Mission & Story",
+    "description": "Learn about our mission to rescue, rehabilitate, and rehome animals while creating brighter futures through adoption, education, and community support.",
+    "icon": "/reference/media/66d2f52117e3.png"
+  },
+  "/adoption/basil": {
+    "filename": "adoption--basil.html",
+    "css": "/reference/adoption--basil.css",
+    "fontCss": "/reference/fonts-7e8da879b75b.css",
+    "title": "Adopt a Rescue Animal | SafeTails",
+    "description": "Discover a rescued animal's story, personality, health information, and adoption details before welcoming your new companion home.",
+    "icon": "/reference/media/66d2f52117e3.png"
+  },
+  "/adoption/charlie": {
+    "filename": "adoption--charlie.html",
+    "css": "/reference/adoption--charlie.css",
+    "fontCss": "/reference/fonts-7e8da879b75b.css",
+    "title": "Adopt a Rescue Animal | SafeTails",
+    "description": "Discover a rescued animal's story, personality, health information, and adoption details before welcoming your new companion home.",
+    "icon": "/reference/media/66d2f52117e3.png"
+  },
+  "/adoption/clover": {
+    "filename": "adoption--clover.html",
+    "css": "/reference/adoption--clover.css",
+    "fontCss": "/reference/fonts-7e8da879b75b.css",
+    "title": "Adopt a Rescue Animal | SafeTails",
+    "description": "Discover a rescued animal's story, personality, health information, and adoption details before welcoming your new companion home.",
+    "icon": "/reference/media/66d2f52117e3.png"
+  },
+  "/adoption/coco": {
+    "filename": "adoption--coco.html",
+    "css": "/reference/adoption--coco.css",
+    "fontCss": "/reference/fonts-7e8da879b75b.css",
+    "title": "Adopt a Rescue Animal | SafeTails",
+    "description": "Discover a rescued animal's story, personality, health information, and adoption details before welcoming your new companion home.",
+    "icon": "/reference/media/66d2f52117e3.png"
+  },
+  "/adoption/daisy": {
+    "filename": "adoption--daisy.html",
+    "css": "/reference/adoption--daisy.css",
+    "fontCss": "/reference/fonts-7e8da879b75b.css",
+    "title": "Adopt a Rescue Animal | SafeTails",
+    "description": "Discover a rescued animal's story, personality, health information, and adoption details before welcoming your new companion home.",
+    "icon": "/reference/media/66d2f52117e3.png"
+  },
+  "/adoption/fig": {
+    "filename": "adoption--fig.html",
+    "css": "/reference/adoption--fig.css",
+    "fontCss": "/reference/fonts-7e8da879b75b.css",
+    "title": "Adopt a Rescue Animal | SafeTails",
+    "description": "Discover a rescued animal's story, personality, health information, and adoption details before welcoming your new companion home.",
+    "icon": "/reference/media/66d2f52117e3.png"
+  },
+  "/adoption/juniper": {
+    "filename": "adoption--juniper.html",
+    "css": "/reference/adoption--juniper.css",
+    "fontCss": "/reference/fonts-7e8da879b75b.css",
+    "title": "Adopt a Rescue Animal | SafeTails",
+    "description": "Discover a rescued animal's story, personality, health information, and adoption details before welcoming your new companion home.",
+    "icon": "/reference/media/66d2f52117e3.png"
+  },
+  "/adoption/kiki": {
+    "filename": "adoption--kiki.html",
+    "css": "/reference/adoption--kiki.css",
+    "fontCss": "/reference/fonts-7e8da879b75b.css",
+    "title": "Adopt a Rescue Animal | SafeTails",
+    "description": "Discover a rescued animal's story, personality, health information, and adoption details before welcoming your new companion home.",
+    "icon": "/reference/media/66d2f52117e3.png"
+  },
+  "/adoption/miso": {
+    "filename": "adoption--miso.html",
+    "css": "/reference/adoption--miso.css",
+    "fontCss": "/reference/fonts-7e8da879b75b.css",
+    "title": "Adopt a Rescue Animal | SafeTails",
+    "description": "Discover a rescued animal's story, personality, health information, and adoption details before welcoming your new companion home.",
+    "icon": "/reference/media/66d2f52117e3.png"
+  },
+  "/adoption/nori": {
+    "filename": "adoption--nori.html",
+    "css": "/reference/adoption--nori.css",
+    "fontCss": "/reference/fonts-7e8da879b75b.css",
+    "title": "Adopt a Rescue Animal | SafeTails",
+    "description": "Discover a rescued animal's story, personality, health information, and adoption details before welcoming your new companion home.",
+    "icon": "/reference/media/66d2f52117e3.png"
+  },
+  "/adoption/pippa": {
+    "filename": "adoption--pippa.html",
+    "css": "/reference/adoption--pippa.css",
+    "fontCss": "/reference/fonts-7e8da879b75b.css",
+    "title": "Adopt a Rescue Animal | SafeTails",
+    "description": "Discover a rescued animal's story, personality, health information, and adoption details before welcoming your new companion home.",
+    "icon": "/reference/media/66d2f52117e3.png"
+  },
+  "/adoption/rocky": {
+    "filename": "adoption--rocky.html",
+    "css": "/reference/adoption--rocky.css",
+    "fontCss": "/reference/fonts-7e8da879b75b.css",
+    "title": "Adopt a Rescue Animal | SafeTails",
+    "description": "Discover a rescued animal's story, personality, health information, and adoption details before welcoming your new companion home.",
+    "icon": "/reference/media/66d2f52117e3.png"
+  },
+  "/adoption/saffron": {
+    "filename": "adoption--saffron.html",
+    "css": "/reference/adoption--saffron.css",
+    "fontCss": "/reference/fonts-7e8da879b75b.css",
+    "title": "Adopt a Rescue Animal | SafeTails",
+    "description": "Discover a rescued animal's story, personality, health information, and adoption details before welcoming your new companion home.",
+    "icon": "/reference/media/66d2f52117e3.png"
+  },
+  "/adoption/velvet": {
+    "filename": "adoption--velvet.html",
+    "css": "/reference/adoption--velvet.css",
+    "fontCss": "/reference/fonts-7e8da879b75b.css",
+    "title": "Adopt a Rescue Animal | SafeTails",
+    "description": "Discover a rescued animal's story, personality, health information, and adoption details before welcoming your new companion home.",
+    "icon": "/reference/media/66d2f52117e3.png"
+  },
+  "/adoption": {
+    "filename": "adoption.html",
+    "css": "/reference/adoption.css",
+    "fontCss": "/reference/fonts-7e8da879b75b.css",
+    "title": "Adopt a Rescue Animal | SafeTails",
+    "description": "Browse rescued dogs, cats, birds, and small animals looking for loving forever homes. Find your perfect companion today.",
+    "icon": "/reference/media/66d2f52117e3.png"
+  },
+  "/blog/building-a-bond-with-your-rescue-pet": {
+    "filename": "blog--building-a-bond-with-your-rescue-pet.html",
+    "css": "/reference/blog--building-a-bond-with-your-rescue-pet.css",
+    "fontCss": "/reference/fonts-7e8da879b75b.css",
+    "title": "Pet Care & Rescue Blog | SafeTails",
+    "description": "Read expert articles on pet care, adoption tips, rescue stories, animal welfare, and helpful resources for pet owners and animal lovers.",
+    "icon": "/reference/media/66d2f52117e3.png"
+  },
+  "/blog/caring-for-your-new-best-friend": {
+    "filename": "blog--caring-for-your-new-best-friend.html",
+    "css": "/reference/blog--caring-for-your-new-best-friend.css",
+    "fontCss": "/reference/fonts-7e8da879b75b.css",
+    "title": "Pet Care & Rescue Blog | SafeTails",
+    "description": "Read expert articles on pet care, adoption tips, rescue stories, animal welfare, and helpful resources for pet owners and animal lovers.",
+    "icon": "/reference/media/66d2f52117e3.png"
+  },
+  "/blog/giving-every-animal-a-second-chance": {
+    "filename": "blog--giving-every-animal-a-second-chance.html",
+    "css": "/reference/blog--giving-every-animal-a-second-chance.css",
+    "fontCss": "/reference/fonts-7e8da879b75b.css",
+    "title": "Pet Care & Rescue Blog | SafeTails",
+    "description": "Read expert articles on pet care, adoption tips, rescue stories, animal welfare, and helpful resources for pet owners and animal lovers.",
+    "icon": "/reference/media/66d2f52117e3.png"
+  },
+  "/blog/supporting-your-local-animal-shelter": {
+    "filename": "blog--supporting-your-local-animal-shelter.html",
+    "css": "/reference/blog--supporting-your-local-animal-shelter.css",
+    "fontCss": "/reference/fonts-7e8da879b75b.css",
+    "title": "Pet Care & Rescue Blog | SafeTails",
+    "description": "Read expert articles on pet care, adoption tips, rescue stories, animal welfare, and helpful resources for pet owners and animal lovers.",
+    "icon": "/reference/media/66d2f52117e3.png"
+  },
+  "/blog/the-benefits-of-adopting-a-rescue-animal": {
+    "filename": "blog--the-benefits-of-adopting-a-rescue-animal.html",
+    "css": "/reference/blog--the-benefits-of-adopting-a-rescue-animal.css",
+    "fontCss": "/reference/fonts-7e8da879b75b.css",
+    "title": "Pet Care & Rescue Blog | SafeTails",
+    "description": "Read expert articles on pet care, adoption tips, rescue stories, animal welfare, and helpful resources for pet owners and animal lovers.",
+    "icon": "/reference/media/66d2f52117e3.png"
+  },
+  "/blog/the-journey-to-a-forever-home": {
+    "filename": "blog--the-journey-to-a-forever-home.html",
+    "css": "/reference/blog--the-journey-to-a-forever-home.css",
+    "fontCss": "/reference/fonts-7e8da879b75b.css",
+    "title": "Pet Care & Rescue Blog | SafeTails",
+    "description": "Read expert articles on pet care, adoption tips, rescue stories, animal welfare, and helpful resources for pet owners and animal lovers.",
+    "icon": "/reference/media/66d2f52117e3.png"
+  },
+  "/blog": {
+    "filename": "blog.html",
+    "css": "/reference/blog.css",
+    "fontCss": "/reference/fonts-7e8da879b75b.css",
+    "title": "Animal Care Blog | SafeTails",
+    "description": "Read expert articles on pet care, adoption, rescue stories, animal health, and responsible pet ownership.",
+    "icon": "/reference/media/66d2f52117e3.png"
+  },
+  "/contact": {
+    "filename": "contact.html",
+    "css": "/reference/contact.css",
+    "fontCss": "/reference/fonts-7e8da879b75b.css",
+    "title": "Contact SafeTails | Get in Touch",
+    "description": "Have questions about adoption, volunteering, donations, or partnerships? Contact the SafeTails team—we're here to help.",
+    "icon": "/reference/media/66d2f52117e3.png"
+  },
+  "/events/paws-adoption-day": {
+    "filename": "events--paws-adoption-day.html",
+    "css": "/reference/events--paws-adoption-day.css",
+    "fontCss": "/reference/fonts-7e8da879b75b.css",
+    "title": "Community Event | SafeTails",
+    "description": "Explore event details, schedules, highlights, and registration information while supporting animal rescue, adoption, and community initiatives.",
+    "icon": "/reference/media/66d2f52117e3.png"
+  },
+  "/events/paws-in-the-park": {
+    "filename": "events--paws-in-the-park.html",
+    "css": "/reference/events--paws-in-the-park.css",
+    "fontCss": "/reference/fonts-7e8da879b75b.css",
+    "title": "Community Event | SafeTails",
+    "description": "Explore event details, schedules, highlights, and registration information while supporting animal rescue, adoption, and community initiatives.",
+    "icon": "/reference/media/66d2f52117e3.png"
+  },
+  "/events/pet-wellness-camp": {
+    "filename": "events--pet-wellness-camp.html",
+    "css": "/reference/events--pet-wellness-camp.css",
+    "fontCss": "/reference/fonts-7e8da879b75b.css",
+    "title": "Community Event | SafeTails",
+    "description": "Explore event details, schedules, highlights, and registration information while supporting animal rescue, adoption, and community initiatives.",
+    "icon": "/reference/media/66d2f52117e3.png"
+  },
+  "/events/volunteer-open-house": {
+    "filename": "events--volunteer-open-house.html",
+    "css": "/reference/events--volunteer-open-house.css",
+    "fontCss": "/reference/fonts-7e8da879b75b.css",
+    "title": "Community Event | SafeTails",
+    "description": "Explore event details, schedules, highlights, and registration information while supporting animal rescue, adoption, and community initiatives.",
+    "icon": "/reference/media/66d2f52117e3.png"
+  },
+  "/events": {
+    "filename": "events.html",
+    "css": "/reference/events.css",
+    "fontCss": "/reference/fonts-7e8da879b75b.css",
+    "title": "Upcoming Animal Shelter Events | SafeTails",
+    "description": "Explore adoption drives, fundraising events, volunteer programs, workshops, and community activities supporting rescued animals.",
+    "icon": "/reference/media/66d2f52117e3.png"
+  },
+  "/": {
+    "filename": "home.html",
+    "css": "/reference/home.css",
+    "fontCss": "/reference/fonts-7e8da879b75b.css",
+    "title": "SafeTails | Animal Shelter & Pet Adoption",
+    "description": "Rescue, rehabilitate, and rehome animals through a modern website designed for shelters, rescue organizations, and adoption centers.",
+    "icon": "/reference/media/66d2f52117e3.png"
+  },
+  "/policies/privacy-policy": {
+    "filename": "policies--privacy-policy.html",
+    "css": "/reference/policies--privacy-policy.css",
+    "fontCss": "/reference/fonts-7e8da879b75b.css",
+    "title": "Legal Information | Safetails",
+    "description": "Access important information regarding our privacy practices, terms of use, cookies, and website policies.",
+    "icon": "/reference/media/66d2f52117e3.png"
+  },
+  "/policies/terms-conditions": {
+    "filename": "policies--terms-conditions.html",
+    "css": "/reference/policies--terms-conditions.css",
+    "fontCss": "/reference/fonts-7e8da879b75b.css",
+    "title": "Legal Information | Safetails",
+    "description": "Access important information regarding our privacy practices, terms of use, cookies, and website policies.",
+    "icon": "/reference/media/66d2f52117e3.png"
+  }
+}

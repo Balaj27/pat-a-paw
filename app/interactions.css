@@ -1,0 +1,207 @@
+.snapshot-page {
+  display: contents;
+}
+
+.appointment-booking {
+  display: grid;
+  gap: 20px;
+  width: 100%;
+}
+
+.appointment-booking #appointment-booking-title {
+  font: 400 2rem/1.2 "Anton SC", sans-serif;
+  color: #303030;
+}
+
+.appointment-booking-message {
+  width: 100%;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.appointment-booking-calendar {
+  display: block;
+  width: 100%;
+  height: 660px;
+  border: 0;
+  border-radius: 16px;
+  background: #fff;
+}
+
+.appointment-booking-link {
+  justify-self: start;
+  border-radius: 999px;
+  border: 1px solid #303030;
+  padding: 12px 20px;
+  background: #f26134;
+  color: #1f1712;
+  font: 700 1rem/1.4 Inter, sans-serif;
+  text-decoration: none;
+}
+
+.appointment-booking-link:hover {
+  background: #f8815d;
+}
+
+.appointment-booking-link:focus-visible {
+  outline: 2px solid #303030;
+  outline-offset: 3px;
+}
+
+[data-safetails-menu][hidden] {
+  display: none !important;
+}
+
+[data-framer-name="Hamburger Menu Icon"] > div {
+  transition: transform 180ms ease;
+}
+
+[data-safetails-menu] a {
+  justify-content: center;
+}
+
+.framer-QCvXn[data-safetails-faq].framer-43x6s7 {
+  --faq-duration: 440ms;
+  --faq-ease: cubic-bezier(.22, 1, .36, 1);
+  gap: 0;
+}
+
+[data-safetails-faq-panel] {
+  display: grid;
+  flex: none;
+  grid-template-rows: 0fr;
+  width: 100%;
+  transition: grid-template-rows var(--faq-duration) var(--faq-ease);
+}
+
+.faq-panel-clip {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.faq-panel-details {
+  display: grid;
+  gap: 24px;
+  padding-top: 24px;
+  opacity: 0;
+  transition: opacity 135ms ease-out;
+}
+
+[data-safetails-faq] [data-framer-name="Icon Wrapper"] {
+  transition: transform var(--faq-duration) var(--faq-ease);
+}
+
+[data-safetails-faq][aria-expanded="true"] [data-safetails-faq-panel] {
+  grid-template-rows: 1fr;
+}
+
+[data-safetails-faq][aria-expanded="true"] .faq-panel-details {
+  opacity: 1;
+  transition: opacity 260ms ease-out 75ms;
+}
+
+[data-safetails-faq][aria-expanded="true"] [data-framer-name="Icon Wrapper"] {
+  transform: rotate(0deg) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-safetails-faq-panel],
+  [data-safetails-faq] .faq-panel-details,
+  [data-safetails-faq][aria-expanded="true"] .faq-panel-details,
+  [data-safetails-faq] [data-framer-name="Icon Wrapper"] {
+    transition: none;
+  }
+}
+
+[data-safetails-status] {
+  margin: 8px 0 0;
+  font: inherit;
+}
+
+[data-safetails-track] {
+  opacity: 1 !important;
+  width: max-content !important;
+  max-width: none !important;
+  animation: safetails-marquee 38s linear infinite;
+}
+
+@keyframes safetails-marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(calc(-50% - 5px)); }
+}
+
+[data-safetails-entrance] {
+  animation: safetails-entrance var(--safetails-duration) var(--safetails-ease)
+    var(--safetails-delay) backwards;
+}
+
+@keyframes safetails-entrance {
+  from {
+    opacity: var(--safetails-from-opacity);
+    transform: var(--safetails-from-transform);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-safetails-scroll-ready] [data-safetails-scroll]:not([data-safetails-scroll-state]) {
+    opacity: 0;
+  }
+
+  [data-safetails-scroll-ready] [data-safetails-scroll-state="entered"] {
+    animation: safetails-scroll-reveal var(--safetails-scroll-duration, 620ms)
+      cubic-bezier(.12, .23, .5, 1) var(--safetails-scroll-delay, 0ms) backwards;
+  }
+
+  [data-safetails-scroll="text"] {
+    --safetails-scroll-duration: 420ms;
+  }
+
+  [data-safetails-scroll-ready] [data-safetails-scroll="card"] {
+    opacity: 1;
+    transform: rotate(var(--safetails-card-angle));
+  }
+
+  [data-safetails-scroll-ready] [data-safetails-scroll="card"]:not([data-safetails-scroll-state]) {
+    opacity: 1;
+    transform: translateY(50px) scale(.85) rotate(var(--safetails-card-angle));
+  }
+
+  [data-safetails-scroll-ready] [data-safetails-scroll="card"][data-safetails-scroll-state="entered"] {
+    animation-name: safetails-card-reveal;
+  }
+
+  [data-safetails-pan] {
+    transform: perspective(1200px) translateX(var(--safetails-pan-x, 0px));
+  }
+
+  [data-safetails-testimonial] {
+    transform: perspective(1200px) rotate(var(--safetails-testimonial-angle, 0deg));
+  }
+}
+
+@keyframes safetails-scroll-reveal {
+  from {
+    opacity: 0;
+    transform: var(--safetails-scroll-transform, none);
+    filter: var(--safetails-scroll-filter, none);
+  }
+}
+
+@keyframes safetails-card-reveal {
+  from { transform: translateY(50px) scale(.85) rotate(var(--safetails-card-angle)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-safetails-track],
+  [data-safetails-entrance] { animation: none; }
+}
+.framer-6jWyo.framer-bmpgw8, .framer-6jWyo .framer-bmpgw8 { display: block; }
+.framer-6jWyo.framer-n0ccwk { gap: 10px; height: 38px; overflow: visible; position: relative; text-decoration: none; width: 140px; }
+.framer-6jWyo .framer-13yxzio { inset: 1px; flex: 0 0 auto; overflow: hidden; position: absolute; will-change: var(--framer-will-change-override, transform); }
+.framer-6jWyo .framer-19yaanm { place-content: center flex-start; align-items: center; display: flex; flex: 0 0 auto; flex-flow: row; gap: 10px; height: min-content; left: 50%; overflow: visible; padding: 0px; position: absolute; top: 50%; width: min-content; }
+.framer-6jWyo .framer-1kflzx5 { flex: 0 0 auto; height: 16px; overflow: visible; position: relative; width: 12px; }
+.framer-6jWyo .framer-e50co { flex: 0 0 auto; height: var(--framer-aspect-ratio-supported, 20px); left: 50%; position: absolute; top: -2px; }
+.framer-6jWyo .framer-1um7t9d { flex: 0 0 auto; height: var(--framer-aspect-ratio-supported, 10px); position: relative; }
+.framer-6jWyo .framer-j4ugry, .framer-6jWyo .framer-jnuwbw { inset: 0px; flex: 0 0 auto; overflow: visible; pointer-events: none; position: absolute; }
+.framer-hcsc7 { aspect-ratio: 0.6 / 1; background-color: var(--1bd4d3i); mask-image: url('data:image/svg+xml,<svg display="block" role="presentation" viewBox="0 0 12 20" xmlns="http://www.w3.org/2000/svg"><path d="M 0 0 L 12 0 L 12 6 L 6 6 Z M 0 6 L 6 6 L 12 12 L 6 12 L 6 18 L 0 12 Z" fill="var(--1bd4d3i, rgb(0, 0, 0))" height="18px" id="td4SVg2I8" transform="translate(0 1.5)" width="12px"/></svg>'), var(--framer-icon-mask, none); mask-mode: alpha, var(--framer-icon-mask-mode, add); mask-position: center center; mask-repeat: no-repeat; mask-size: auto; width: 12px; }
+
