@@ -4,14 +4,14 @@ import { useEffect, useRef } from 'react';
 import { connectScrollEffects } from './scroll-effects';
 
 const faqAnswers = [
-  'Browse our available pets, submit an inquiry, meet your chosen companion, and complete the adoption process with our team.',
-  'We have dogs, cats, rabbits, and other rescued animals looking for loving forever homes.',
+  'Browse our adoptable cats, send an inquiry about the cat you’d like to meet, and our team will guide you through the next steps.',
+  'Visit our Adoption page to see the cats currently available and learn about their personalities and care needs.',
   'Every adoption includes a health check, vaccinations, microchip, and post-adoption guidance.',
   "Please bring a valid photo ID and any required documents. We'll guide you through the rest.",
-  'Yes. Foster families provide temporary care until animals find their homes.',
+  'Yes. Foster families give cats a safe, temporary home while they wait for adoption.',
   'Complete our volunteer application, attend a short orientation, and start making a difference.',
-  'You can donate online, sponsor an animal, or contribute food, supplies, and essential care items.',
-  'Yes. We accept rescued and surrendered animals based on available space and our intake process.',
+  'You can donate online, sponsor a cat, or contribute cat food and shelter supplies.',
+  'Yes. We take in rescued and surrendered cats as space allows. Contact us to ask about intake.',
 ];
 
 function makeKeyboardButton(element, label, action, signal) {
