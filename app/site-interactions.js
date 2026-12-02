@@ -223,6 +223,33 @@ function connectForms(root, signal) {
   }
 }
 
+function connectHeroCat(root, signal) {
+  const hero = root.querySelector('.home-visit-hero');
+  const cat = hero?.querySelector('.home-hero-cat');
+  if (!cat) return;
+
+  const motion = window.matchMedia('(prefers-reduced-motion: no-preference)');
+  const limit = (value) => Math.max(-1, Math.min(1, value));
+  const reset = () => {
+    cat.style.removeProperty('--cat-gaze-x');
+    cat.style.removeProperty('--cat-gaze-y');
+    cat.style.removeProperty('--cat-head-angle');
+  };
+
+  hero.addEventListener('pointermove', (event) => {
+    if (!motion.matches || event.pointerType === 'touch') return;
+    const { left, top, width, height } = cat.getBoundingClientRect();
+    if (!width || !height) return;
+    const x = limit((event.clientX - left - width / 2) / (width / 2));
+    const y = limit((event.clientY - top - height / 2) / (height / 2));
+    cat.style.setProperty('--cat-gaze-x', `${x * 8}px`);
+    cat.style.setProperty('--cat-gaze-y', `${y * 7}px`);
+    cat.style.setProperty('--cat-head-angle', `${x * 5}deg`);
+  }, { signal });
+  hero.addEventListener('pointerleave', reset, { signal });
+  motion.addEventListener('change', reset, { signal });
+}
+
 export default function SiteInteractions({ markup }) {
   const container = useRef(null);
 
@@ -235,6 +262,7 @@ export default function SiteInteractions({ markup }) {
     connectSlideshows(root, signal);
     connectMarquees(root);
     connectForms(root, signal);
+    connectHeroCat(root, signal);
     connectScrollEffects(root, signal);
     return () => controller.abort();
   }, []);

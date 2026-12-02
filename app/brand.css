@@ -30,13 +30,85 @@ body.pat-a-cat-site {
 .pat-a-cat-logo {
   display: block;
   flex: none;
-  width: 50px;
-  height: 50px;
-}
-
-footer .pat-a-cat-logo {
   width: 64px;
   height: 64px;
+}
+
+nav .pat-a-cat-logo {
+  width: 72px;
+  height: 72px;
+}
+
+footer.mobile-site-footer[data-framer-name="Phone"] .framer-vfpih0 {
+  padding: 28px 20px;
+}
+
+footer.mobile-site-footer[data-framer-name="Phone"] .framer-gbiqmv {
+  flex-direction: row;
+  align-items: center;
+  gap: 14px;
+}
+
+footer.mobile-site-footer[data-framer-name="Phone"] .framer-1lc6f66 {
+  flex: 1;
+  width: auto;
+  min-width: 0;
+  justify-content: flex-start;
+}
+
+footer.mobile-site-footer[data-framer-name="Phone"] .framer-1ln65aj {
+  gap: 8px;
+  overflow: visible;
+}
+
+footer.mobile-site-footer[data-framer-name="Phone"] .framer-luttm6 {
+  gap: 16px;
+}
+
+.mobile-footer-navigation {
+  display: grid;
+  gap: 12px;
+  width: 100%;
+}
+
+.mobile-footer-navigation ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mobile-footer-navigation a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 4px 0;
+  color: var(--brand-ink);
+  font: 700 .9375rem/1.3 Inter, sans-serif;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.mobile-footer-navigation a:is(:hover, [aria-current="page"]) {
+  color: var(--brand-teal-dark);
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.mobile-footer-navigation a:focus-visible {
+  outline: 2px solid var(--brand-teal-dark);
+  outline-offset: 2px;
+}
+
+.mobile-footer-navigation .mobile-footer-legal {
+  border-top: 1px solid #173f3d33;
+}
+
+.mobile-footer-legal a {
+  font-size: .875rem;
+  font-weight: 600;
 }
 
 .about-brand-hero {
@@ -53,29 +125,28 @@ footer .pat-a-cat-logo {
 
 .home-visit-hero {
   display: grid;
-  gap: 16px;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr);
+  align-items: center;
+  gap: 12px clamp(16px, 4vw, 64px);
   width: 100%;
   color: var(--brand-ink);
 }
 
+.home-visit-copy {
+  display: grid;
+  gap: 20px;
+}
+
 .home-visit-hero h1 {
-  max-width: 21ch;
+  max-width: 19ch;
   margin: 0;
-  font: 400 clamp(2.35rem, 5.8vw, 5.25rem)/1.05 "Anton SC", sans-serif;
+  font: 400 clamp(2.35rem, 5.5vw, 5.25rem)/1.05 "Anton SC", sans-serif;
 }
 
 .home-visit-hero p {
-  max-width: 82ch;
+  max-width: 58ch;
   margin: 0;
   font: 500 1rem/1.55 Inter, sans-serif;
-}
-
-.home-visit-actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px 24px;
 }
 
 .home-visit-buttons {
@@ -89,6 +160,7 @@ footer .pat-a-cat-logo {
   box-sizing: border-box;
   align-items: center;
   justify-content: center;
+  gap: 8px;
   min-height: 44px;
   padding: 10px 16px;
   border: 1px solid var(--brand-teal-dark);
@@ -109,36 +181,35 @@ footer .pat-a-cat-logo {
   color: var(--brand-ink);
 }
 
-.home-visit-scroll {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  max-width: 100%;
-  color: var(--brand-ink);
-  font: 750 .875rem/1.3 Inter, sans-serif;
-  text-decoration: none;
-}
-
-.home-visit-scroll:hover .home-visit-scroll-label {
-  text-decoration: underline;
-}
-
-.home-visit-scroll img {
-  width: 64px;
-  height: 64px;
-  object-fit: contain;
+.home-hero-cat {
+  display: block;
+  justify-self: center;
+  width: min(100%, 540px);
+  height: auto;
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .home-visit-scroll img {
-    animation: visit-kitten-run 1.3s ease-in-out 2;
+  .home-hero-cat-head {
+    transform-box: fill-box;
+    transform-origin: center 85%;
+    transform: rotate(var(--cat-head-angle, 0deg));
+    transition: transform 160ms ease-out;
+  }
+
+  .home-hero-cat-pupils {
+    transform: translate(var(--cat-gaze-x, 0px), var(--cat-gaze-y, 0px));
+    transition: transform 110ms ease-out;
   }
 }
 
-@keyframes visit-kitten-run {
-  0%, 100% { transform: translate(0); }
-  35% { transform: translate(4px, -4px) rotate(-5deg); }
-  70% { transform: translate(8px, 5px) rotate(5deg); }
+@media (max-width: 809px) {
+  .home-visit-hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .home-hero-cat {
+    width: min(100%, 330px);
+  }
 }
 
 .home-visit-hero a:focus-visible,
@@ -148,13 +219,9 @@ footer .pat-a-cat-logo {
 }
 
 #book-a-visit,
-#visit-information {
+#visit-information,
+#our-heritage {
   scroll-margin-top: 116px;
-}
-
-.home-visit-information {
-  width: min(calc(100% - 40px), 1400px);
-  margin-inline: auto;
 }
 
 body.pat-a-cat-site .contact-visit-info {
@@ -197,10 +264,6 @@ body.pat-a-cat-site .contact-visit-info {
 .visit-information dd a {
   color: var(--brand-teal-dark);
   text-decoration: underline;
-}
-
-.visit-information-book {
-  margin-top: 20px;
 }
 
 .pat-a-cat-site .framer-6rtk5[style*="background-color:var(--token-5d491172"] p.framer-text {
