@@ -3,176 +3,176 @@
     "filename": "about.html",
     "css": "/reference/about.css",
     "fontCss": "/reference/fonts-7e8da879b75b.css",
-    "title": "About SafeTails | Our Mission & Story",
+    "title": "About Pat a Cat | Our Mission & Story",
     "description": "Learn about our mission to rescue, rehabilitate, and rehome cats while creating brighter futures through adoption, education, and community support.",
-    "icon": "/reference/media/66d2f52117e3.png"
+    "icon": "/images/brand/pat-a-cat-icon.png"
   },
   "/adoption/miso": {
     "filename": "adoption--miso.html",
     "css": "/reference/adoption--miso.css",
     "fontCss": "/reference/fonts-7e8da879b75b.css",
-    "title": "Meet Miso | SafeTails Cat Adoption",
-    "description": "Get to know Miso, an adoptable cat at SafeTails. Read about their personality, care needs, and ideal home.",
-    "icon": "/reference/media/66d2f52117e3.png"
+    "title": "Meet Miso | Pat a Cat Cat Adoption",
+    "description": "Get to know Miso, an adoptable cat at Pat a Cat. Read about their personality, care needs, and ideal home.",
+    "icon": "/images/brand/pat-a-cat-icon.png"
   },
   "/adoption/pippa": {
     "filename": "adoption--pippa.html",
     "css": "/reference/adoption--pippa.css",
     "fontCss": "/reference/fonts-7e8da879b75b.css",
-    "title": "Meet Pippa | SafeTails Cat Adoption",
-    "description": "Get to know Pippa, an adoptable cat at SafeTails. Read about their personality, care needs, and ideal home.",
-    "icon": "/reference/media/66d2f52117e3.png"
+    "title": "Meet Pippa | Pat a Cat Cat Adoption",
+    "description": "Get to know Pippa, an adoptable cat at Pat a Cat. Read about their personality, care needs, and ideal home.",
+    "icon": "/images/brand/pat-a-cat-icon.png"
   },
   "/adoption/saffron": {
     "filename": "adoption--saffron.html",
     "css": "/reference/adoption--saffron.css",
     "fontCss": "/reference/fonts-7e8da879b75b.css",
-    "title": "Meet Saffron | SafeTails Cat Adoption",
-    "description": "Get to know Saffron, an adoptable cat at SafeTails. Read about their personality, care needs, and ideal home.",
-    "icon": "/reference/media/66d2f52117e3.png"
+    "title": "Meet Saffron | Pat a Cat Cat Adoption",
+    "description": "Get to know Saffron, an adoptable cat at Pat a Cat. Read about their personality, care needs, and ideal home.",
+    "icon": "/images/brand/pat-a-cat-icon.png"
   },
   "/adoption/velvet": {
     "filename": "adoption--velvet.html",
     "css": "/reference/adoption--velvet.css",
     "fontCss": "/reference/fonts-7e8da879b75b.css",
-    "title": "Meet Velvet | SafeTails Cat Adoption",
-    "description": "Get to know Velvet, an adoptable cat at SafeTails. Read about their personality, care needs, and ideal home.",
-    "icon": "/reference/media/66d2f52117e3.png"
+    "title": "Meet Velvet | Pat a Cat Cat Adoption",
+    "description": "Get to know Velvet, an adoptable cat at Pat a Cat. Read about their personality, care needs, and ideal home.",
+    "icon": "/images/brand/pat-a-cat-icon.png"
   },
   "/adoption": {
     "filename": "adoption.html",
     "css": "/reference/adoption.css",
     "fontCss": "/reference/fonts-7e8da879b75b.css",
-    "title": "Adopt a Rescue Cat | SafeTails",
-    "description": "Meet the rescued cats waiting for a home at SafeTails. Read their profiles and find out how to apply to adopt.",
-    "icon": "/reference/media/66d2f52117e3.png"
+    "title": "Adopt a Rescue Cat | Pat a Cat",
+    "description": "Meet the rescued cats waiting for a home at Pat a Cat. Read their profiles and find out how to apply to adopt.",
+    "icon": "/images/brand/pat-a-cat-icon.png"
   },
   "/blog/building-a-bond-with-your-rescue-pet": {
     "filename": "blog--building-a-bond-with-your-rescue-pet.html",
     "css": "/reference/blog--building-a-bond-with-your-rescue-pet.css",
     "fontCss": "/reference/fonts-7e8da879b75b.css",
-    "title": "Cat Care & Rescue Blog | SafeTails",
+    "title": "Cat Care & Rescue Blog | Pat a Cat",
     "description": "Read expert articles on cat care, adoption tips, rescue stories, cat welfare, and helpful resources for cat owners and cat lovers.",
-    "icon": "/reference/media/66d2f52117e3.png"
+    "icon": "/images/brand/pat-a-cat-icon.png"
   },
   "/blog/caring-for-your-new-best-friend": {
     "filename": "blog--caring-for-your-new-best-friend.html",
     "css": "/reference/blog--caring-for-your-new-best-friend.css",
     "fontCss": "/reference/fonts-7e8da879b75b.css",
-    "title": "Cat Care & Rescue Blog | SafeTails",
+    "title": "Cat Care & Rescue Blog | Pat a Cat",
     "description": "Read expert articles on cat care, adoption tips, rescue stories, cat welfare, and helpful resources for cat owners and cat lovers.",
-    "icon": "/reference/media/66d2f52117e3.png"
+    "icon": "/images/brand/pat-a-cat-icon.png"
   },
   "/blog/giving-every-animal-a-second-chance": {
     "filename": "blog--giving-every-animal-a-second-chance.html",
     "css": "/reference/blog--giving-every-animal-a-second-chance.css",
     "fontCss": "/reference/fonts-7e8da879b75b.css",
-    "title": "Cat Care & Rescue Blog | SafeTails",
+    "title": "Cat Care & Rescue Blog | Pat a Cat",
     "description": "Read expert articles on cat care, adoption tips, rescue stories, cat welfare, and helpful resources for cat owners and cat lovers.",
-    "icon": "/reference/media/66d2f52117e3.png"
+    "icon": "/images/brand/pat-a-cat-icon.png"
   },
   "/blog/supporting-your-local-animal-shelter": {
     "filename": "blog--supporting-your-local-animal-shelter.html",
     "css": "/reference/blog--supporting-your-local-animal-shelter.css",
     "fontCss": "/reference/fonts-7e8da879b75b.css",
-    "title": "Cat Care & Rescue Blog | SafeTails",
+    "title": "Cat Care & Rescue Blog | Pat a Cat",
     "description": "Read expert articles on cat care, adoption tips, rescue stories, cat welfare, and helpful resources for cat owners and cat lovers.",
-    "icon": "/reference/media/66d2f52117e3.png"
+    "icon": "/images/brand/pat-a-cat-icon.png"
   },
   "/blog/the-benefits-of-adopting-a-rescue-animal": {
     "filename": "blog--the-benefits-of-adopting-a-rescue-animal.html",
     "css": "/reference/blog--the-benefits-of-adopting-a-rescue-animal.css",
     "fontCss": "/reference/fonts-7e8da879b75b.css",
-    "title": "Cat Care & Rescue Blog | SafeTails",
+    "title": "Cat Care & Rescue Blog | Pat a Cat",
     "description": "Read expert articles on cat care, adoption tips, rescue stories, cat welfare, and helpful resources for cat owners and cat lovers.",
-    "icon": "/reference/media/66d2f52117e3.png"
+    "icon": "/images/brand/pat-a-cat-icon.png"
   },
   "/blog/the-journey-to-a-forever-home": {
     "filename": "blog--the-journey-to-a-forever-home.html",
     "css": "/reference/blog--the-journey-to-a-forever-home.css",
     "fontCss": "/reference/fonts-7e8da879b75b.css",
-    "title": "Cat Care & Rescue Blog | SafeTails",
+    "title": "Cat Care & Rescue Blog | Pat a Cat",
     "description": "Read expert articles on cat care, adoption tips, rescue stories, cat welfare, and helpful resources for cat owners and cat lovers.",
-    "icon": "/reference/media/66d2f52117e3.png"
+    "icon": "/images/brand/pat-a-cat-icon.png"
   },
   "/blog": {
     "filename": "blog.html",
     "css": "/reference/blog.css",
     "fontCss": "/reference/fonts-7e8da879b75b.css",
-    "title": "Cat Care Blog | SafeTails",
+    "title": "Cat Care Blog | Pat a Cat",
     "description": "Read expert articles on cat care, adoption, rescue stories, cat health, and responsible cat ownership.",
-    "icon": "/reference/media/66d2f52117e3.png"
+    "icon": "/images/brand/pat-a-cat-icon.png"
   },
   "/contact": {
     "filename": "contact.html",
     "css": "/reference/contact.css",
     "fontCss": "/reference/fonts-7e8da879b75b.css",
-    "title": "Contact SafeTails | Get in Touch",
-    "description": "Contact SafeTails with questions about cat adoption, volunteering, donations, or shelter visits.",
-    "icon": "/reference/media/66d2f52117e3.png"
+    "title": "Contact Pat a Cat | Get in Touch",
+    "description": "Contact Pat a Cat with questions about cat adoption, volunteering, donations, or shelter visits.",
+    "icon": "/images/brand/pat-a-cat-icon.png"
   },
   "/events/paws-adoption-day": {
     "filename": "events--paws-adoption-day.html",
     "css": "/reference/events--paws-adoption-day.css",
     "fontCss": "/reference/fonts-7e8da879b75b.css",
-    "title": "Community Event | SafeTails",
+    "title": "Community Event | Pat a Cat",
     "description": "Explore event details, schedules, highlights, and registration information while supporting cat rescue, adoption, and community initiatives.",
-    "icon": "/reference/media/66d2f52117e3.png"
+    "icon": "/images/brand/pat-a-cat-icon.png"
   },
   "/events/paws-in-the-park": {
     "filename": "events--paws-in-the-park.html",
     "css": "/reference/events--paws-in-the-park.css",
     "fontCss": "/reference/fonts-7e8da879b75b.css",
-    "title": "Community Event | SafeTails",
+    "title": "Community Event | Pat a Cat",
     "description": "Explore event details, schedules, highlights, and registration information while supporting cat rescue, adoption, and community initiatives.",
-    "icon": "/reference/media/66d2f52117e3.png"
+    "icon": "/images/brand/pat-a-cat-icon.png"
   },
   "/events/pet-wellness-camp": {
     "filename": "events--pet-wellness-camp.html",
     "css": "/reference/events--pet-wellness-camp.css",
     "fontCss": "/reference/fonts-7e8da879b75b.css",
-    "title": "Community Event | SafeTails",
+    "title": "Community Event | Pat a Cat",
     "description": "Explore event details, schedules, highlights, and registration information while supporting cat rescue, adoption, and community initiatives.",
-    "icon": "/reference/media/66d2f52117e3.png"
+    "icon": "/images/brand/pat-a-cat-icon.png"
   },
   "/events/volunteer-open-house": {
     "filename": "events--volunteer-open-house.html",
     "css": "/reference/events--volunteer-open-house.css",
     "fontCss": "/reference/fonts-7e8da879b75b.css",
-    "title": "Community Event | SafeTails",
+    "title": "Community Event | Pat a Cat",
     "description": "Explore event details, schedules, highlights, and registration information while supporting cat rescue, adoption, and community initiatives.",
-    "icon": "/reference/media/66d2f52117e3.png"
+    "icon": "/images/brand/pat-a-cat-icon.png"
   },
   "/events": {
     "filename": "events.html",
     "css": "/reference/events.css",
     "fontCss": "/reference/fonts-7e8da879b75b.css",
-    "title": "Upcoming Cat Shelter Events | SafeTails",
+    "title": "Upcoming Cat Shelter Events | Pat a Cat",
     "description": "Explore adoption drives, fundraising events, volunteer programs, workshops, and community activities supporting rescued cats.",
-    "icon": "/reference/media/66d2f52117e3.png"
+    "icon": "/images/brand/pat-a-cat-icon.png"
   },
   "/": {
     "filename": "home.html",
     "css": "/reference/home.css",
     "fontCss": "/reference/fonts-7e8da879b75b.css",
-    "title": "SafeTails | Cat Rescue & Adoption",
-    "description": "SafeTails rescues cats, helps them recover, and finds them loving homes. Meet adoptable cats and learn how to foster, volunteer, or support the shelter.",
-    "icon": "/reference/media/66d2f52117e3.png"
+    "title": "Pat a Cat | Cat Rescue & Adoption",
+    "description": "Pat a Cat rescues cats, helps them recover, and finds them loving homes. Meet adoptable cats and learn how to foster, volunteer, or support the shelter.",
+    "icon": "/images/brand/pat-a-cat-icon.png"
   },
   "/policies/privacy-policy": {
     "filename": "policies--privacy-policy.html",
     "css": "/reference/policies--privacy-policy.css",
     "fontCss": "/reference/fonts-7e8da879b75b.css",
-    "title": "Legal Information | Safetails",
+    "title": "Legal Information | Pat a Cat",
     "description": "Access important information regarding our privacy practices, terms of use, cookies, and website policies.",
-    "icon": "/reference/media/66d2f52117e3.png"
+    "icon": "/images/brand/pat-a-cat-icon.png"
   },
   "/policies/terms-conditions": {
     "filename": "policies--terms-conditions.html",
     "css": "/reference/policies--terms-conditions.css",
     "fontCss": "/reference/fonts-7e8da879b75b.css",
-    "title": "Legal Information | Safetails",
+    "title": "Legal Information | Pat a Cat",
     "description": "Access important information regarding our privacy practices, terms of use, cookies, and website policies.",
-    "icon": "/reference/media/66d2f52117e3.png"
+    "icon": "/images/brand/pat-a-cat-icon.png"
   }
 }

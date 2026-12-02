@@ -201,7 +201,7 @@ function connectForms(root, signal) {
   for (const form of root.querySelectorAll('form')) {
     form.addEventListener('submit', (event) => {
       event.preventDefault();
-      const subject = form.querySelector('button[type="submit"]')?.textContent.trim() || 'SafeTails inquiry';
+      const subject = form.querySelector('button[type="submit"]')?.textContent.trim() || 'Pat a Cat inquiry';
       openEmail(subject, [...new FormData(form)].filter(([, value]) => value !== ''), form);
     }, { signal });
   }
@@ -214,7 +214,7 @@ function connectForms(root, signal) {
     button.setAttribute('aria-label', 'Subscribe to the newsletter');
     const subscribe = (event) => {
       event.preventDefault();
-      if (input.reportValidity()) openEmail('SafeTails newsletter signup', [['Email', input.value]], wrapper);
+      if (input.reportValidity()) openEmail('Pat a Cat newsletter signup', [['Email', input.value]], wrapper);
     };
     button.addEventListener('click', subscribe, { signal });
     input.addEventListener('keydown', (event) => {

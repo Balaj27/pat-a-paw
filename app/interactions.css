@@ -38,7 +38,7 @@
 
 .appointment-booking #appointment-booking-title {
   font: 400 2rem/1.2 "Anton SC", sans-serif;
-  color: #303030;
+  color: var(--brand-ink);
 }
 
 .appointment-booking-message {
@@ -59,20 +59,20 @@
 .appointment-booking-link {
   justify-self: start;
   border-radius: 999px;
-  border: 1px solid #303030;
+  border: 1px solid var(--brand-ink);
   padding: 12px 20px;
-  background: #f26134;
-  color: #1f1712;
+  background: var(--brand-teal-dark);
+  color: var(--brand-paper);
   font: 700 1rem/1.4 Inter, sans-serif;
   text-decoration: none;
 }
 
 .appointment-booking-link:hover {
-  background: #f8815d;
+  background: var(--brand-ink);
 }
 
 .appointment-booking-link:focus-visible {
-  outline: 2px solid #303030;
+  outline: 2px solid var(--brand-teal-dark);
   outline-offset: 3px;
 }
 

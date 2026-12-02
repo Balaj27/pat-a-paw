@@ -1,0 +1,208 @@
+body.pat-a-cat-site {
+  --brand-ink: #173f3d;
+  --brand-teal-dark: #006b65;
+  --brand-teal: #28bebd;
+  --brand-paper: #f9fdfc;
+  --brand-mint: #e5f8f4;
+  --brand-lavender: #ded3fa;
+  --brand-pink: #f5b4d4;
+  --brand-yellow: #f9e69c;
+  --brand-blue: #bcebf5;
+  --brand-gold-ink: #745600;
+  --brand-pink-ink: #8a365b;
+  --brand-lavender-ink: #604394;
+
+  /* Color tokens shared by the imported page layouts. */
+  --token-cfcb6ae7-8ec1-439d-817c-def0ae158571: var(--brand-teal-dark);
+  --token-8d83b20f-afb8-49e9-8e92-41398de30522: var(--brand-teal);
+  --token-7dd94c59-dd7a-40ba-9c40-54c289b1efeb: var(--brand-ink);
+  --token-9183a636-4564-4ba4-b6e5-9e63500aed03: var(--brand-ink);
+  --token-fe6174ab-39da-4c14-97a1-240df2d1fb10: var(--brand-paper);
+  --token-f2deecae-484a-4242-b6b5-737e885e981a: var(--brand-paper);
+  --token-4f8df3c7-fa8a-4e41-abea-044eca9b30a2: var(--brand-mint);
+  --token-d1c1241e-553d-49a9-8834-d92ddc9c72f7: var(--brand-lavender);
+  --token-81e149df-cdf3-420a-aa0e-87d7bec06712: var(--brand-pink);
+  --token-5d491172-2db4-4b89-a84b-13d073884410: var(--brand-yellow);
+  --token-d6b7692b-f224-412f-8461-fc3149ef35c7: var(--brand-blue);
+  --token-6fe9d23a-411b-4959-ad62-b8b595c965d3: #173f3da6;
+}
+
+.pat-a-cat-logo {
+  display: block;
+  flex: none;
+  width: 50px;
+  height: 50px;
+}
+
+footer .pat-a-cat-logo {
+  width: 64px;
+  height: 64px;
+}
+
+.about-brand-hero {
+  --token-5d491172-2db4-4b89-a84b-13d073884410: var(--brand-teal-dark);
+}
+
+.pat-a-cat-site .blog-brand-hero {
+  background-color: var(--brand-lavender);
+}
+
+.blog-brand-hero :is(h1, p).framer-text {
+  color: var(--brand-ink);
+}
+
+.home-visit-hero {
+  display: grid;
+  gap: 16px;
+  width: 100%;
+  color: var(--brand-ink);
+}
+
+.home-visit-hero h1 {
+  max-width: 21ch;
+  margin: 0;
+  font: 400 clamp(2.35rem, 5.8vw, 5.25rem)/1.05 "Anton SC", sans-serif;
+}
+
+.home-visit-hero p {
+  max-width: 82ch;
+  margin: 0;
+  font: 500 1rem/1.55 Inter, sans-serif;
+}
+
+.home-visit-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+}
+
+.home-visit-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.home-visit-button {
+  display: inline-flex;
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 1px solid var(--brand-teal-dark);
+  border-radius: 999px;
+  background: var(--brand-paper);
+  color: var(--brand-teal-dark);
+  font: 750 .875rem/1.2 Inter, sans-serif;
+  text-decoration: none;
+}
+
+.home-visit-button--primary {
+  background: var(--brand-teal-dark);
+  color: var(--brand-paper);
+}
+
+.home-visit-button:hover {
+  background: var(--brand-lavender);
+  color: var(--brand-ink);
+}
+
+.home-visit-scroll {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 100%;
+  color: var(--brand-ink);
+  font: 750 .875rem/1.3 Inter, sans-serif;
+  text-decoration: none;
+}
+
+.home-visit-scroll:hover .home-visit-scroll-label {
+  text-decoration: underline;
+}
+
+.home-visit-scroll img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .home-visit-scroll img {
+    animation: visit-kitten-run 1.3s ease-in-out 2;
+  }
+}
+
+@keyframes visit-kitten-run {
+  0%, 100% { transform: translate(0); }
+  35% { transform: translate(4px, -4px) rotate(-5deg); }
+  70% { transform: translate(8px, 5px) rotate(5deg); }
+}
+
+.home-visit-hero a:focus-visible,
+.visit-information a:focus-visible {
+  outline: 2px solid var(--brand-teal-dark);
+  outline-offset: 3px;
+}
+
+#book-a-visit,
+#visit-information {
+  scroll-margin-top: 116px;
+}
+
+.home-visit-information {
+  width: min(calc(100% - 40px), 1400px);
+  margin-inline: auto;
+}
+
+body.pat-a-cat-site .contact-visit-info {
+  aspect-ratio: auto;
+  height: auto;
+  justify-content: center;
+}
+
+.visit-information {
+  box-sizing: border-box;
+  width: 100%;
+  padding: clamp(20px, 3.5vw, 40px);
+  border: 1px solid var(--brand-teal-dark);
+  border-radius: 24px;
+  background: var(--brand-paper);
+  color: var(--brand-ink);
+  font: 500 1rem/1.5 Inter, sans-serif;
+}
+
+.visit-information h2 {
+  margin: 0 0 18px;
+  font: 400 clamp(1.65rem, 3vw, 2.5rem)/1.1 "Anton SC", sans-serif;
+}
+
+.visit-information dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+  gap: 16px 24px;
+  margin: 0;
+}
+
+.visit-information dt {
+  font-weight: 800;
+}
+
+.visit-information dd {
+  margin: 3px 0 0;
+}
+
+.visit-information dd a {
+  color: var(--brand-teal-dark);
+  text-decoration: underline;
+}
+
+.visit-information-book {
+  margin-top: 20px;
+}
+
+.pat-a-cat-site .framer-6rtk5[style*="background-color:var(--token-5d491172"] p.framer-text {
+  color: var(--brand-ink);
+}
