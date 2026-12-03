@@ -40,6 +40,14 @@ function connectNavigation(root, signal) {
       link.classList.replace('framer-v-e5b1x2', 'framer-v-37vi6e');
       link.dataset.framerName = 'Phone Primary';
     }
+
+    const homeLink = document.createElement('a');
+    homeLink.className = 'mobile-nav-home';
+    homeLink.href = '/';
+    homeLink.textContent = 'Home';
+    if (window.location.pathname === '/') homeLink.setAttribute('aria-current', 'page');
+    panel.prepend(homeLink);
+
     trigger.closest('nav').append(panel);
     trigger.setAttribute('aria-expanded', 'false');
     trigger.setAttribute('aria-controls', panel.id);

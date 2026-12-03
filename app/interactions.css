@@ -84,6 +84,18 @@
   transition: transform 180ms ease;
 }
 
+section[data-framer-name="Steps"] .framer-8EooT[data-framer-name="Phone"] > [data-framer-name="Card 1"] {
+  position: sticky;
+  top: 140px;
+}
+
+@media (max-width: 809.98px) {
+  section.framer-kybjg9 [data-framer-name="Heading"] {
+    position: relative;
+    top: auto;
+  }
+}
+
 [data-safetails-menu] a {
   justify-content: center;
 }

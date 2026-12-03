@@ -79,6 +79,19 @@ nav.framer-G3xzv[data-framer-name="Phone Open"] [data-safetails-menu] {
   box-shadow: 0 8px 24px #173f3d26;
 }
 
+.mobile-nav-home {
+  display: flex;
+  padding: 8px 16px;
+  border: 1px solid var(--brand-ink);
+  border-radius: 999px;
+  background: var(--brand-paper);
+  box-shadow: -2px 2px var(--brand-ink);
+  color: var(--brand-ink);
+  font: 700 14px/1.4 "Inter Display", Inter, sans-serif;
+  letter-spacing: .06em;
+  text-decoration: none;
+}
+
 footer.mobile-site-footer[data-framer-name="Phone"] .framer-vfpih0 {
   padding: 28px 20px;
 }
