@@ -7,38 +7,6 @@
     "description": "Learn about our mission to rescue, rehabilitate, and rehome cats while creating brighter futures through adoption, education, and community support.",
     "icon": "/images/brand/pat-a-cat-icon.png"
   },
-  "/adoption/miso": {
-    "filename": "adoption--miso.html",
-    "css": "/reference/adoption--miso.css",
-    "fontCss": "/reference/fonts-7e8da879b75b.css",
-    "title": "Meet Miso | Pat a Cat Cat Adoption",
-    "description": "Get to know Miso, an adoptable cat at Pat a Cat. Read about their personality, care needs, and ideal home.",
-    "icon": "/images/brand/pat-a-cat-icon.png"
-  },
-  "/adoption/pippa": {
-    "filename": "adoption--pippa.html",
-    "css": "/reference/adoption--pippa.css",
-    "fontCss": "/reference/fonts-7e8da879b75b.css",
-    "title": "Meet Pippa | Pat a Cat Cat Adoption",
-    "description": "Get to know Pippa, an adoptable cat at Pat a Cat. Read about their personality, care needs, and ideal home.",
-    "icon": "/images/brand/pat-a-cat-icon.png"
-  },
-  "/adoption/saffron": {
-    "filename": "adoption--saffron.html",
-    "css": "/reference/adoption--saffron.css",
-    "fontCss": "/reference/fonts-7e8da879b75b.css",
-    "title": "Meet Saffron | Pat a Cat Cat Adoption",
-    "description": "Get to know Saffron, an adoptable cat at Pat a Cat. Read about their personality, care needs, and ideal home.",
-    "icon": "/images/brand/pat-a-cat-icon.png"
-  },
-  "/adoption/velvet": {
-    "filename": "adoption--velvet.html",
-    "css": "/reference/adoption--velvet.css",
-    "fontCss": "/reference/fonts-7e8da879b75b.css",
-    "title": "Meet Velvet | Pat a Cat Cat Adoption",
-    "description": "Get to know Velvet, an adoptable cat at Pat a Cat. Read about their personality, care needs, and ideal home.",
-    "icon": "/images/brand/pat-a-cat-icon.png"
-  },
   "/adoption": {
     "filename": "adoption.html",
     "css": "/reference/adoption.css",
