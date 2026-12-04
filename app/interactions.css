@@ -37,7 +37,9 @@
 }
 
 .appointment-booking #appointment-booking-title {
-  font: 400 2rem/1.2 "Anton SC", sans-serif;
+  font-weight: 400;
+  font-size: 2rem;
+  line-height: 1.2;
   color: var(--brand-ink);
 }
 
@@ -63,7 +65,9 @@
   padding: 12px 20px;
   background: var(--brand-teal-dark);
   color: var(--brand-paper);
-  font: 700 1rem/1.4 Inter, sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 1.4;
   text-decoration: none;
 }
 
