@@ -159,6 +159,14 @@
     "description": "Pat a Cat rescues cats, helps them recover, and finds them loving homes. Meet adoptable cats and learn how to foster, volunteer, or support the shelter.",
     "icon": "/images/brand/pat-a-cat-icon.png"
   },
+  "/support": {
+    "filename": "support.html",
+    "css": "/reference/policies--privacy-policy.css",
+    "fontCss": "/reference/fonts-7e8da879b75b.css",
+    "title": "Support Our Mission | Pat a Cat",
+    "description": "Support Pat a Cat with a donation that helps cover food, litter, shelter upkeep, and veterinary care for rescued cats.",
+    "icon": "/images/brand/pat-a-cat-icon.png"
+  },
   "/policies/privacy-policy": {
     "filename": "policies--privacy-policy.html",
     "css": "/reference/policies--privacy-policy.css",

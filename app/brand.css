@@ -85,6 +85,7 @@ nav.framer-G3xzv[data-framer-name="Phone Open"] [data-safetails-menu] {
   box-shadow: 0 8px 24px #173f3d26;
 }
 
+.nav-support,
 .nav-instagram {
   display: inline-flex;
   align-items: center;
@@ -92,14 +93,29 @@ nav.framer-G3xzv[data-framer-name="Phone Open"] [data-safetails-menu] {
   box-sizing: border-box;
   min-height: 44px;
   padding: 8px 16px;
-  border: 1px solid var(--brand-teal-dark);
+  border: 1px solid;
   border-radius: 999px;
-  background: var(--brand-teal-dark);
-  color: var(--brand-paper);
   font-size: 14px;
   font-weight: 700;
   line-height: 1.4;
   text-decoration: none;
+}
+
+.nav-support {
+  border-color: var(--brand-ink);
+  background: var(--brand-paper);
+  color: var(--brand-ink);
+  letter-spacing: .06em;
+}
+
+.nav-support:is(:hover, [aria-current="page"]) {
+  background: var(--brand-mint);
+}
+
+.nav-instagram {
+  border-color: var(--brand-teal-dark);
+  background: var(--brand-teal-dark);
+  color: var(--brand-paper);
 }
 
 .nav-instagram:hover {
@@ -107,6 +123,7 @@ nav.framer-G3xzv[data-framer-name="Phone Open"] [data-safetails-menu] {
   color: var(--brand-ink);
 }
 
+.nav-support:focus-visible,
 .nav-instagram:focus-visible {
   outline: 2px solid var(--brand-teal-dark);
   outline-offset: 2px;
@@ -137,20 +154,22 @@ footer.mobile-site-footer[data-framer-name="Phone"] .framer-gbiqmv {
   gap: 14px;
 }
 
-footer.mobile-site-footer[data-framer-name="Phone"] .framer-1lc6f66 {
-  flex: 1;
-  width: auto;
-  min-width: 0;
-  justify-content: flex-start;
-}
-
-footer.mobile-site-footer[data-framer-name="Phone"] .framer-1ln65aj {
-  gap: 8px;
-  overflow: visible;
-}
-
 footer.mobile-site-footer[data-framer-name="Phone"] .framer-luttm6 {
   gap: 16px;
+}
+
+.footer-social {
+  display: grid;
+  flex: none;
+  gap: 8px;
+}
+
+.footer-social p {
+  margin: 0;
+  color: var(--brand-ink);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.4;
 }
 
 .mobile-footer-navigation {
@@ -225,14 +244,22 @@ footer.mobile-site-footer[data-framer-name="Phone"] .framer-luttm6 {
 .home-visit-copy {
   display: grid;
   gap: 20px;
+  container-type: inline-size;
 }
 
 .home-visit-hero h1 {
-  max-width: 19ch;
   margin: 0;
   font-weight: 400;
-  font-size: clamp(2.35rem, 5.5vw, 5.25rem);
+  font-size: clamp(2rem, 10.5cqi, 5.25rem);
   line-height: 1.05;
+}
+
+.home-visit-headline-secondary {
+  display: block;
+  margin-top: 8px;
+  font-size: clamp(1.5rem, 4.7cqi, 2.5rem);
+  font-weight: 700;
+  line-height: 1.2;
 }
 
 .home-visit-hero p {
@@ -284,20 +311,6 @@ footer.mobile-site-footer[data-framer-name="Phone"] .framer-luttm6 {
   height: auto;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .home-hero-cat-head {
-    transform-box: fill-box;
-    transform-origin: center 85%;
-    transform: rotate(var(--cat-head-angle, 0deg));
-    transition: transform 160ms ease-out;
-  }
-
-  .home-hero-cat-pupils {
-    transform: translate(var(--cat-gaze-x, 0px), var(--cat-gaze-y, 0px));
-    transition: transform 110ms ease-out;
-  }
-}
-
 @media (max-width: 809px) {
   .home-visit-hero {
     grid-template-columns: minmax(0, 1fr);
@@ -312,6 +325,73 @@ footer.mobile-site-footer[data-framer-name="Phone"] .framer-luttm6 {
 .visit-information a:focus-visible {
   outline: 2px solid var(--brand-teal-dark);
   outline-offset: 3px;
+}
+
+.support-page {
+  display: grid;
+  box-sizing: border-box;
+  align-items: start;
+  gap: clamp(24px, 5vw, 64px);
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding: clamp(112px, 12vw, 156px) clamp(20px, 5vw, 64px) clamp(48px, 7vw, 80px);
+  color: var(--brand-ink);
+}
+
+.support-copy {
+  display: grid;
+  gap: 16px;
+  max-width: 62ch;
+  font-size: clamp(1rem, 1.35vw, 1.125rem);
+  line-height: 1.6;
+}
+
+.support-copy h1 {
+  margin: 0 0 4px;
+  font-size: clamp(2.25rem, 5vw, 4.25rem);
+  font-weight: 750;
+  line-height: 1.08;
+}
+
+.support-copy p {
+  margin: 0;
+}
+
+.support-donation {
+  display: grid;
+  box-sizing: border-box;
+  justify-self: center;
+  justify-items: center;
+  gap: 12px;
+  width: 100%;
+  max-width: 19.5rem;
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--brand-teal-dark);
+  border-radius: 24px;
+  background: #fff;
+  text-align: center;
+}
+
+.support-donation figcaption {
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.support-donation img {
+  display: block;
+  width: min(100%, 241px);
+  height: auto;
+}
+
+@media (min-width: 810px) {
+  .support-page {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 19.5rem);
+    align-items: center;
+    padding-top: clamp(136px, 12vw, 156px);
+  }
 }
 
 #book-a-visit,
@@ -386,13 +466,85 @@ footer.mobile-site-footer[data-framer-name="Phone"] .framer-luttm6 {
   overflow-wrap: anywhere;
 }
 
+.resident-cats {
+  display: grid;
+  gap: 20px;
+  width: 100%;
+  color: var(--brand-ink);
+}
+
+.resident-cats h3 {
+  margin: 0;
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
+  font-weight: 750;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.resident-cat-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.resident-cat-list li {
+  box-sizing: border-box;
+  flex: 0 0 calc((100% - 16px) / 2);
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--brand-ink);
+  border-radius: 24px;
+  background: var(--brand-paper);
+}
+
+.resident-cat-list img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.resident-cat-list .resident-cat-photo-right {
+  object-position: 78% center;
+}
+
+.resident-cat-list li > div {
+  padding: 12px 14px 16px;
+}
+
+.resident-cat-list h4 {
+  margin: 0 0 4px;
+  font-size: 1.25rem;
+  font-weight: 750;
+  line-height: 1.2;
+}
+
+.resident-cat-list p {
+  margin: 0;
+  font-size: .9375rem;
+  line-height: 1.4;
+}
+
 @media (min-width: 810px) {
+  .resident-cat-list li {
+    flex-basis: calc((100% - 32px) / 3);
+  }
+
   .home-stats {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 @media (min-width: 1200px) {
+  .resident-cat-list li {
+    flex-basis: calc((100% - 64px) / 5);
+  }
+
   #our-heritage [data-framer-name="Heading"],
   #our-heritage [data-framer-name="Heading"] > [data-framer-name="Title"] {
     align-items: center;
@@ -447,6 +599,10 @@ body.pat-a-cat-site .contact-visit-info {
 
 .visit-information dd {
   margin: 3px 0 0;
+}
+
+.visit-information dd + dd {
+  margin-top: 8px;
 }
 
 .visit-information dd a {

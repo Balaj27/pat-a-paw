@@ -191,7 +191,7 @@ function connectMarquees(root) {
   }
 }
 
-function openEmail(subject, fields, element) {
+function openEmail(subject, fields, element, recipient = 'hello@safetails.org') {
   let status = element.querySelector('[data-safetails-status]');
   if (!status) {
     status = document.createElement('p');
@@ -202,7 +202,7 @@ function openEmail(subject, fields, element) {
   }
   status.textContent = 'An email draft is ready to send in your mail app.';
   const body = fields.map(([key, value]) => key + ': ' + value).join('\n');
-  window.location.href = 'mailto:hello@safetails.org?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  window.location.href = 'mailto:' + recipient + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
 }
 
 function connectForms(root, signal) {
@@ -210,7 +210,8 @@ function connectForms(root, signal) {
     form.addEventListener('submit', (event) => {
       event.preventDefault();
       const subject = form.querySelector('button[type="submit"]')?.textContent.trim() || 'Pat a Cat inquiry';
-      openEmail(subject, [...new FormData(form)].filter(([, value]) => value !== ''), form);
+      const fields = [...new FormData(form)].filter(([, value]) => value !== '');
+      openEmail(subject, fields, form, form.dataset.emailRecipient);
     }, { signal });
   }
 
@@ -231,33 +232,6 @@ function connectForms(root, signal) {
   }
 }
 
-function connectHeroCat(root, signal) {
-  const hero = root.querySelector('.home-visit-hero');
-  const cat = hero?.querySelector('.home-hero-cat');
-  if (!cat) return;
-
-  const motion = window.matchMedia('(prefers-reduced-motion: no-preference)');
-  const limit = (value) => Math.max(-1, Math.min(1, value));
-  const reset = () => {
-    cat.style.removeProperty('--cat-gaze-x');
-    cat.style.removeProperty('--cat-gaze-y');
-    cat.style.removeProperty('--cat-head-angle');
-  };
-
-  hero.addEventListener('pointermove', (event) => {
-    if (!motion.matches || event.pointerType === 'touch') return;
-    const { left, top, width, height } = cat.getBoundingClientRect();
-    if (!width || !height) return;
-    const x = limit((event.clientX - left - width / 2) / (width / 2));
-    const y = limit((event.clientY - top - height / 2) / (height / 2));
-    cat.style.setProperty('--cat-gaze-x', `${x * 8}px`);
-    cat.style.setProperty('--cat-gaze-y', `${y * 7}px`);
-    cat.style.setProperty('--cat-head-angle', `${x * 5}deg`);
-  }, { signal });
-  hero.addEventListener('pointerleave', reset, { signal });
-  motion.addEventListener('change', reset, { signal });
-}
-
 export default function SiteInteractions({ markup }) {
   const container = useRef(null);
 
@@ -270,7 +244,6 @@ export default function SiteInteractions({ markup }) {
     connectSlideshows(root, signal);
     connectMarquees(root);
     connectForms(root, signal);
-    connectHeroCat(root, signal);
     connectScrollEffects(root, signal);
     return () => controller.abort();
   }, []);
