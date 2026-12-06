@@ -45,6 +45,11 @@ nav .pat-a-cat-logo {
   height: 72px;
 }
 
+nav[data-framer-name="Desktop"] nav[data-framer-name="Links"] {
+  align-items: center;
+  width: max-content;
+}
+
 nav.framer-G3xzv.framer-or80t4:is([data-framer-name="Phone"], [data-framer-name="Phone Open"]) {
   /* The imported phone header sets its background inline. */
   background-color: transparent !important;
@@ -86,6 +91,7 @@ nav.framer-G3xzv[data-framer-name="Phone Open"] [data-safetails-menu] {
 }
 
 .nav-support,
+.nav-booking,
 .nav-instagram {
   display: inline-flex;
   align-items: center;
@@ -99,6 +105,7 @@ nav.framer-G3xzv[data-framer-name="Phone Open"] [data-safetails-menu] {
   font-weight: 700;
   line-height: 1.4;
   text-decoration: none;
+  white-space: nowrap;
 }
 
 .nav-support {
@@ -112,18 +119,21 @@ nav.framer-G3xzv[data-framer-name="Phone Open"] [data-safetails-menu] {
   background: var(--brand-mint);
 }
 
+.nav-booking,
 .nav-instagram {
   border-color: var(--brand-teal-dark);
   background: var(--brand-teal-dark);
   color: var(--brand-paper);
 }
 
+.nav-booking:hover,
 .nav-instagram:hover {
   background: var(--brand-lavender);
   color: var(--brand-ink);
 }
 
 .nav-support:focus-visible,
+.nav-booking:focus-visible,
 .nav-instagram:focus-visible {
   outline: 2px solid var(--brand-teal-dark);
   outline-offset: 2px;
@@ -187,7 +197,7 @@ footer.mobile-site-footer[data-framer-name="Phone"] .framer-luttm6 {
   list-style: none;
 }
 
-.mobile-footer-navigation a {
+.mobile-footer-navigation a:not(:where(.nav-booking)) {
   display: flex;
   align-items: center;
   min-height: 44px;
@@ -200,10 +210,18 @@ footer.mobile-site-footer[data-framer-name="Phone"] .framer-luttm6 {
   overflow-wrap: anywhere;
 }
 
-.mobile-footer-navigation a:is(:hover, [aria-current="page"]) {
+.mobile-footer-navigation a:not(:where(.nav-booking)):is(:hover, [aria-current="page"]) {
   color: var(--brand-teal-dark);
   text-decoration: underline;
   text-underline-offset: .2em;
+}
+
+.mobile-footer-navigation li:has(> .nav-booking) {
+  grid-column: 1 / -1;
+}
+
+.mobile-footer-navigation .nav-booking {
+  margin-block: 4px;
 }
 
 .mobile-footer-navigation a:focus-visible {
@@ -252,14 +270,6 @@ footer.mobile-site-footer[data-framer-name="Phone"] .framer-luttm6 {
   font-weight: 400;
   font-size: clamp(2rem, 10.5cqi, 5.25rem);
   line-height: 1.05;
-}
-
-.home-visit-headline-secondary {
-  display: block;
-  margin-top: 8px;
-  font-size: clamp(1.5rem, 4.7cqi, 2.5rem);
-  font-weight: 700;
-  line-height: 1.2;
 }
 
 .home-visit-hero p {
@@ -395,6 +405,8 @@ footer.mobile-site-footer[data-framer-name="Phone"] .framer-luttm6 {
 }
 
 #book-a-visit,
+#booking-form,
+#contact-details,
 #visit-information,
 #our-heritage {
   scroll-margin-top: 116px;
@@ -553,6 +565,12 @@ footer.mobile-site-footer[data-framer-name="Phone"] .framer-luttm6 {
   .home-about-copy {
     max-width: 75rem;
     text-align: center;
+    container-type: inline-size;
+  }
+
+  .home-about-copy h2 {
+    font-size: min(3.125rem, 4cqi);
+    white-space: nowrap;
   }
 
   .home-stats {
@@ -564,6 +582,14 @@ body.pat-a-cat-site .contact-visit-info {
   aspect-ratio: auto;
   height: auto;
   justify-content: center;
+}
+
+section[data-framer-name="Cta"]:has([data-framer-name="CTA Content"]) {
+  background-color: var(--brand-ink);
+}
+
+section[data-framer-name="Cta"] > [data-framer-name="Container"]:has(> [data-framer-name="CTA Content"]) {
+  gap: clamp(24px, 4vw, 48px);
 }
 
 .visit-information {
