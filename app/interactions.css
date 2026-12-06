@@ -84,8 +84,11 @@
   display: none !important;
 }
 
-[data-framer-name="Hamburger Menu Icon"] > div {
-  transition: transform 180ms ease;
+[data-framer-name="Hamburger Menu Icon"] > div,
+[data-safetails-menu],
+[data-safetails-menu] * {
+  animation: none;
+  transition: none;
 }
 
 section[data-framer-name="Steps"] .framer-8EooT[data-framer-name="Phone"] > [data-framer-name="Card 1"] {

@@ -36,6 +36,9 @@ function connectNavigation(root, signal) {
     panel.id = 'mobile-navigation-' + index;
     panel.dataset.safetailsMenu = '';
     panel.hidden = true;
+    for (const element of panel.querySelectorAll('[data-safetails-entrance]')) {
+      element.removeAttribute('data-safetails-entrance');
+    }
     for (const link of panel.querySelectorAll('a.framer-v-e5b1x2')) {
       link.classList.replace('framer-v-e5b1x2', 'framer-v-37vi6e');
       link.dataset.framerName = 'Phone Primary';

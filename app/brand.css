@@ -396,7 +396,25 @@ footer.mobile-site-footer[data-framer-name="Phone"] .framer-luttm6 {
   height: auto;
 }
 
+@media (width < 810px) {
+  .support-page .support-desktop {
+    display: none;
+  }
+
+  .support-donation-note {
+    font-weight: 400;
+  }
+}
+
 @media (min-width: 810px) {
+  .support-page .support-mobile {
+    display: none;
+  }
+
+  .support-donation figcaption {
+    order: -1;
+  }
+
   .support-page {
     grid-template-columns: minmax(0, 1fr) minmax(0, 19.5rem);
     align-items: center;
@@ -582,6 +600,20 @@ body.pat-a-cat-site .contact-visit-info {
   aspect-ratio: auto;
   height: auto;
   justify-content: center;
+}
+
+@media (width < 810px) {
+  .contact-visit-info {
+    order: 1;
+  }
+
+  #book-a-visit {
+    padding-bottom: 24px;
+  }
+
+  #contact-details {
+    padding-top: 20px;
+  }
 }
 
 section[data-framer-name="Cta"]:has([data-framer-name="CTA Content"]) {
