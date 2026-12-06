@@ -132,6 +132,25 @@ nav.framer-G3xzv[data-framer-name="Phone Open"] [data-safetails-menu] {
   color: var(--brand-ink);
 }
 
+nav[data-framer-name="Links"] :is(.nav-booking, .nav-instagram),
+footer nav .nav-booking,
+:is(nav[data-framer-name="Links"], footer nav) a > [data-framer-name="Cta"] {
+  border-color: var(--brand-ink);
+  background-color: var(--brand-paper) !important;
+  color: var(--brand-ink);
+}
+
+:is(nav[data-framer-name="Links"], footer nav) a > [data-framer-name="Cta"] .framer-text {
+  color: var(--brand-ink);
+}
+
+nav[data-framer-name="Links"] :is(.nav-booking, .nav-instagram, .mobile-nav-home):hover,
+footer nav .nav-booking:hover,
+:is(nav[data-framer-name="Links"], footer nav) a:is(:hover, [aria-current="page"]) > [data-framer-name="Cta"],
+nav[data-framer-name="Links"] .mobile-nav-home[aria-current="page"] {
+  background-color: var(--brand-mint) !important;
+}
+
 .nav-support:focus-visible,
 .nav-booking:focus-visible,
 .nav-instagram:focus-visible {
@@ -214,6 +233,22 @@ footer.mobile-site-footer[data-framer-name="Phone"] .framer-luttm6 {
   color: var(--brand-teal-dark);
   text-decoration: underline;
   text-underline-offset: .2em;
+}
+
+.mobile-footer-navigation ul:not(.mobile-footer-legal) a:not(.nav-booking) {
+  display: inline-flex;
+  box-sizing: border-box;
+  margin-block: 4px;
+  padding: 8px 16px;
+  border: 1px solid var(--brand-ink);
+  border-radius: 999px;
+  background: var(--brand-paper);
+  color: var(--brand-ink);
+}
+
+.mobile-footer-navigation ul:not(.mobile-footer-legal) a:not(.nav-booking):is(:hover, [aria-current="page"]) {
+  background: var(--brand-mint);
+  text-decoration: none;
 }
 
 .mobile-footer-navigation li:has(> .nav-booking) {
